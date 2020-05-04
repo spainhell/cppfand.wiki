@@ -1,5 +1,5 @@
 Projekt si klade za cíl přepsat původní zveřejněný PC-FAND 4.2x do "něčeho modernějšího".
-S ohledem na to, že PC-FAND je napsán v Turbo Pascalu s využitím přímého přístupu k HW a často se používá vložený assembler, rozhodl jsem se jej přepsat do C++. Přišlo mi to jako nejvhodnější varianta. Např. Python nebo C# jsou už příliš vzdálené původnímu přístupu.
+S ohledem na to, že PC-FAND je napsán v Borland Pascalu s využitím přímého přístupu k HW a často se používá vložený assembler, rozhodl jsem se jej přepsat do C++. Přišlo mi to jako nejvhodnější varianta. Např. Python nebo C# jsou už příliš vzdálené původnímu přístupu.
 Na přepisu jsem začal pracovat začátkem dubna 2020. Nejdříve jsem se snažil zjistit, kde kód "začíná". Pak jsem začal s přepisem jednotlivých funkcí a procedur, podle toho, na co se původní kód odkazoval a co volal. Od začátku je dodržováno původní rozdělení do souborů.
 Po pár dnech jsem se rozhodl, že začnu přepisovat celé soubory. Napsal jsem si v C# konzolovku, která převádí původní PAS soubory do CPP. Není to sice ideální, ale i tak to ušetří dost času.
 Pro původní Pascal string jsem napsal třídu pstring.
